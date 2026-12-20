@@ -1,10 +1,23 @@
 {
-  "updatedAt": "2026-12-19T17:30:49+08:00",
+  "updatedAt": "2026-12-20T17:38:47+08:00",
   "source": "https://fantasy-5.com/california/past-numbers",
   "sourceType": "third-party; verify against California Lottery",
   "dateConvention": "Asia/Taipei",
   "dateNote": "date 為台灣顯示日期；sourceLocalDate 為加州當地開獎日期",
   "records": [
+    {
+      "date": "2026-12-20",
+      "period": "",
+      "numbers": [
+        5,
+        8,
+        26,
+        28,
+        31
+      ],
+      "source": "fantasy-5.com",
+      "sourceLocalDate": "2026-12-19"
+    },
     {
       "date": "2026-12-19",
       "period": "",
